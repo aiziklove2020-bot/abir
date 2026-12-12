@@ -1,0 +1,1 @@
+Open preview/index.html in Chrome after extracting the ZIP. Images are embedded. preview/admin.html is a demo only. For the full server project see project/README.txt. Change default admin password before deployment. Vercel deployment requires persistent storage configuration.
